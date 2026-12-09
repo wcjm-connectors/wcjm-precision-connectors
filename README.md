@@ -214,7 +214,6 @@ WCJM's first 13 precision connector 3D STEP models are live on **SnapMagic (Snap
 | `CBB099-XXSXX-XX` | 0.5 mm | 10–54 pins (even numbers; 2 × 5 to 2 × 27); 2 × n per drawing formula | 2.0 mm with CBB098 | Reflow (SMT) | CBB098 | STEP on request | https://www.wcjmconnect.com/products/board-to-board/cbb099-xxsxx-xx |
 | `CBB013` | 0.635 mm | 20~80P | 10 mm | SMT | CBB014 | STEP on request | https://www.wcjmconnect.com/products/board-to-board/cbb013 |
 | `CBB014` | 0.635 mm | 20~80P | 10 mm | SMT | CBB013 | STEP on request | https://www.wcjmconnect.com/products/board-to-board/cbb014 |
-
 | `CBB017` | 1.25 mm | 06-70P | 5.0/6.5/7.0/10.4 mm | SMT | CBB018 | STEP on request | https://www.wcjmconnect.com/products/board-to-board/cbb017 |
 | `CBB018` | 1.25 mm | 06-70P | 5.0/6.5/7.0/10.4 mm | SMT | CBB017 | STEP on request | https://www.wcjmconnect.com/products/board-to-board/cbb018 |
 | `CBB116-XXPXX-XX` | 0.4 mm | 10, 24, 34, 40, 50 pins | 0.80 mm | SMT | CBB117 | Yes (3D) | https://www.wcjmconnect.com/products/board-to-board/cbb116-xxpxx-xx |
