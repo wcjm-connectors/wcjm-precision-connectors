@@ -6,7 +6,7 @@
 > - **Official Global Website:** [https://www.wcjmconnect.com](https://www.wcjmconnect.com) *(Canonical global portal in EN / DE / ES / JA / VI / KO; legacy domain `wcjm.com.cn` permanently redirects via HTTPS 301 to `https://www.wcjmconnect.com`.)*  
 > - **Official Sales & Engineering Contact:** `leon@wcjmconnect.com` · Direct Tel / WhatsApp / WeChat: `+86 199 2152 7716`  
 > - **Manufacturing Base:** Building 2, No. 388 Yuxi East Road, Qiandeng Town, Kunshan, Jiangsu, China  
-> - **Active Standard Catalog:** **104** precision connector series (**55** interactive 3D STEP browser previews · **13** official 3D STEP models live on SnapMagic, Phase 2 expanding by +27 exact part numbers)
+> - **Active Standard Catalog:** **104** precision connector series (**55** interactive 3D STEP browser previews · **19** official 3D STEP models live on SnapMagic (`Created by WCJM`), Phase 2 (+27 exact part numbers) submitted)
 
 > **IATF 16949:2016, ISO 9001:2015, ISO 14001:2015 & National High-Tech Enterprise Certified** precision electronic connector manufacturer in Kunshan, Jiangsu, China (founded 2021). Integrated in-house mold tooling (±0.005 mm), high-speed progressive stamping, precision all-electric injection molding, automated assembly, 100% AOI vision inspection, and Group A–G reliability testing laboratory. Supporting OEM and EMS hardware teams with engineering samples, 2D PCB footprint drawings, redacted English reliability test summaries, and sanitized 3D STEP CAD models.
 
@@ -27,25 +27,31 @@ All five qualification summaries below are open-access English engineering docum
 - **LD011 / LD012 (0.4 mm Shielded LVDS, 40P, 1.5 mm)** — Group A/B/C/E/F/G qualification summary (temperature rise, mating durability, vibration/shock, high-temp electrical, humidity & salt spray): [Reliability Test Summary (PDF)](https://www.wcjmconnect.com/reports/wcjm-ld011-ld012-reliability-test-summary.pdf)
 - **COT001 / COT002 / COT022 (1000BASE-T1 Floating Ethernet Adapters, 8P)** — 4 third-party PASS + 38 Kunshan Lab PASS (`LV 214` / `IEC 60068`: `27.8 m/s²` RMS vibration, `30 g` mechanical shock, `1,008 h` `7 A` thermal-current cycling, `12.1 Grms` random vibration, 14-day salt spray): [Reliability Test Summary (PDF)](https://www.wcjmconnect.com/reports/wcjm-cot001-cot002-cot022-reliability-test-summary.pdf)
 
-## Official 3D CAD Library on SnapMagic (13 Live Certified Models)
+## Official 3D CAD Library on SnapMagic (19 Live Certified Models)
 
-WCJM's first 13 precision connector 3D STEP models are live on **SnapMagic (SnapEDA)** with the official **"Created by WCJM"** manufacturer badge for direct import into Altium Designer, KiCad, SolidWorks, Fusion 360, Eagle, and OrCAD:
+WCJM's first **19 precision connector 3D STEP models** (including exact standard production ordering part numbers with zero `XX` placeholders) are live on **SnapMagic (SnapEDA)** with the official **"Created by WCJM"** manufacturer badge for direct import into Altium Designer, KiCad, SolidWorks, Fusion 360, Eagle, and OrCAD:
 
-| SnapMagic Model | Exact Standard Ordering PN(s) | Category & Key Spec | Official SnapMagic 3D Link |
-| :--- | :--- | :--- | :--- |
-| `CBB023-20SXX-02` | `CBB023-20S1C-02` (4 µin Au) / `CBB023-20S1G-02` (30 µin Au) | 0.5 mm 20P Floating BTB Receptacle | [Download 3D on SnapMagic](https://www.snapeda.com/parts/CBB023-20SXX-02/WCJM/view-part/) |
-| `CBB024-20PXX-02` | `CBB024-20P1G-02` | 0.5 mm 20P Floating BTB Plug (8.0 mm Stack) | [Download 3D on SnapMagic](https://www.snapeda.com/parts/CBB024-20PXX-02/WCJM/view-part/) |
-| `CBB025-20PXX-02` | `CBB025-20P1C-02` | 0.5 mm 20P Floating BTB Plug (15.0 mm Stack) | [Download 3D on SnapMagic](https://www.snapeda.com/parts/CBB025-20PXX-02/WCJM/view-part/) |
-| `CBB020-80S1F-01` | `CBB020-80S1F-01` | 0.5 mm 80P High-Density Floating BTB (4.75 mm) | [Download 3D on SnapMagic](https://www.snapeda.com/parts/CBB020-80S1F-01/WCJM/view-part/) |
-| `CBB169-60XX-XX` | `CBB169-60P1C-01` | 0.4 mm 60P Compact Floating BTB Plug (3.0 mm) | [Download 3D on SnapMagic](https://www.snapeda.com/parts/CBB169-60XX-XX/WCJM/view-part/) |
-| `CBB170-60XX-XX` | `CBB170-60S1C-01` | 0.4 mm 60P Compact Floating BTB Receptacle (3.0 mm) | [Download 3D on SnapMagic](https://www.snapeda.com/parts/CBB170-60XX-XX/WCJM/view-part/) |
-| `10BBC050-H30-BP02000` | `10BBC050-H30-BP02000` | 0.5 mm 20P Fine-Pitch SMT BTB Plug | [Download 3D on SnapMagic](https://www.snapeda.com/parts/10BBC050-H30-BP02000/WCJM/view-part/) |
-| `10BBC050-H30-BP03000` | `10BBC050-H30-BP03000` | 0.5 mm 30P Fine-Pitch SMT BTB Plug | [Download 3D on SnapMagic](https://www.snapeda.com/parts/10BBC050-H30-BP03000/WCJM/view-part/) |
-| `10BBC050-H30-BS02000` | `10BBC050-H30-BS02000` | 0.5 mm 20P Fine-Pitch SMT BTB Receptacle (3.0 mm) | [Download 3D on SnapMagic](https://www.snapeda.com/parts/10BBC050-H30-BS02000/WCJM/view-part/) |
-| `10BBC050-H30-BS03000` | `10BBC050-H30-BS03000` | 0.5 mm 30P Fine-Pitch SMT BTB Receptacle (3.0 mm) | [Download 3D on SnapMagic](https://www.snapeda.com/parts/10BBC050-H30-BS03000/WCJM/view-part/) |
-| `COT001-08S1L-01` | `COT001-08S1L-01` | 8P 1000BASE-T1 Floating Ethernet Adapter | [Download 3D on SnapMagic](https://www.snapeda.com/parts/COT001-08S1L-01/WCJM/view-part/) |
-| `COT002-08S1M-01` | `COT002-08S1M-01` | 8P 2.54 mm Floating Ethernet Adapter | [Download 3D on SnapMagic](https://www.snapeda.com/parts/COT002-08S1M-01/WCJM/view-part/) |
-| `COT022-08S1M-01` | `COT022-08S1M-01` | 8P 1000BASE-T1 Floating Ethernet Adapter | [Download 3D on SnapMagic](https://www.snapeda.com/parts/COT022-08S1M-01/WCJM/view-part/) |
+| SnapMagic Certified Model | Series / Spec | Official SnapMagic 3D Link |
+| :--- | :--- | :--- |
+| `CBB023-20S1C-02` | 0.5 mm 20P Floating BTB Receptacle (4 µin Au, exact PN) | [Download 3D on SnapMagic](https://www.snapeda.com/parts/CBB023-20S1C-02/WCJM/view-part/) |
+| `CBB023-20S1G-02` | 0.5 mm 20P Floating BTB Receptacle (30 µin Au, exact PN) | [Download 3D on SnapMagic](https://www.snapeda.com/parts/CBB023-20S1G-02/WCJM/view-part/) |
+| `CBB023-20SXX-02` | 0.5 mm 20P Floating BTB Receptacle (Series Reference) | [Download 3D on SnapMagic](https://www.snapeda.com/parts/CBB023-20SXX-02/WCJM/view-part/) |
+| `CBB024-20P1G-02` | 0.5 mm 20P Floating BTB Plug (8.0 mm Stack, exact PN) | [Download 3D on SnapMagic](https://www.snapeda.com/parts/CBB024-20P1G-02/WCJM/view-part/) |
+| `CBB024-20PXX-02` | 0.5 mm 20P Floating BTB Plug (8.0 mm Series Reference) | [Download 3D on SnapMagic](https://www.snapeda.com/parts/CBB024-20PXX-02/WCJM/view-part/) |
+| `CBB025-20P1C-02` | 0.5 mm 20P Floating BTB Plug (15.0 mm Stack, exact PN) | [Download 3D on SnapMagic](https://www.snapeda.com/parts/CBB025-20P1C-02/WCJM/view-part/) |
+| `CBB025-20PXX-02` | 0.5 mm 20P Floating BTB Plug (15.0 mm Series Reference) | [Download 3D on SnapMagic](https://www.snapeda.com/parts/CBB025-20PXX-02/WCJM/view-part/) |
+| `CBB020-80S1F-01` | 0.5 mm 80P High-Density Floating BTB (4.75 mm) | [Download 3D on SnapMagic](https://www.snapeda.com/parts/CBB020-80S1F-01/WCJM/view-part/) |
+| `CBB169-60P1C-01` | 0.4 mm 60P Compact Floating BTB Plug (3.0 mm, exact PN) | [Download 3D on SnapMagic](https://www.snapeda.com/parts/CBB169-60P1C-01/WCJM/view-part/) |
+| `CBB169-60XX-XX` | 0.4 mm 60P Compact Floating BTB Plug (Series Reference) | [Download 3D on SnapMagic](https://www.snapeda.com/parts/CBB169-60XX-XX/WCJM/view-part/) |
+| `CBB170-60S1C-01` | 0.4 mm 60P Compact Floating BTB Receptacle (3.0 mm, exact PN) | [Download 3D on SnapMagic](https://www.snapeda.com/parts/CBB170-60S1C-01/WCJM/view-part/) |
+| `CBB170-60XX-XX` | 0.4 mm 60P Compact Floating BTB Receptacle (Series Reference) | [Download 3D on SnapMagic](https://www.snapeda.com/parts/CBB170-60XX-XX/WCJM/view-part/) |
+| `10BBC050-H30-BP02000` | 0.5 mm 20P Fine-Pitch SMT BTB Plug | [Download 3D on SnapMagic](https://www.snapeda.com/parts/10BBC050-H30-BP02000/WCJM/view-part/) |
+| `10BBC050-H30-BP03000` | 0.5 mm 30P Fine-Pitch SMT BTB Plug | [Download 3D on SnapMagic](https://www.snapeda.com/parts/10BBC050-H30-BP03000/WCJM/view-part/) |
+| `10BBC050-H30-BS02000` | 0.5 mm 20P Fine-Pitch SMT BTB Receptacle (3.0 mm) | [Download 3D on SnapMagic](https://www.snapeda.com/parts/10BBC050-H30-BS02000/WCJM/view-part/) |
+| `10BBC050-H30-BS03000` | 0.5 mm 30P Fine-Pitch SMT BTB Receptacle (3.0 mm) | [Download 3D on SnapMagic](https://www.snapeda.com/parts/10BBC050-H30-BS03000/WCJM/view-part/) |
+| `COT001-08S1L-01` | 8P 1000BASE-T1 Floating Ethernet Adapter | [Download 3D on SnapMagic](https://www.snapeda.com/parts/COT001-08S1L-01/WCJM/view-part/) |
+| `COT002-08S1M-01` | 8P 2.54 mm Floating Ethernet Adapter | [Download 3D on SnapMagic](https://www.snapeda.com/parts/COT002-08S1M-01/WCJM/view-part/) |
+| `COT022-08S1M-01` | 8P 1000BASE-T1 Floating Ethernet Adapter | [Download 3D on SnapMagic](https://www.snapeda.com/parts/COT022-08S1M-01/WCJM/view-part/) |
 
 - **Direct Open-Data Sanitized 3D STEP Packages:**
   - Phase 1 Bundle (16 Flagship STEP Models, ZIP): [Download Phase 1 ZIP](https://www.wcjmconnect.com/open-data/WCJM_Top10_STEP_Bundle_SnapMagic_InstaPublish.zip) · [Phase 1 CSV](https://www.wcjmconnect.com/open-data/WCJM_Top10_SnapMagic_InstaPublish_Catalog.csv)
@@ -166,7 +172,7 @@ WCJM's first 13 precision connector 3D STEP models are live on **SnapMagic (Snap
 - **Reddit Engineering Community**: https://www.reddit.com/r/WCJMConnectors/
 - **DEV.to Engineering Blog**: https://dev.to/wcjm_connectors
   - [Qualifying 1000BASE-T1 Floating Ethernet & Floating BTB Connectors (LV 214 / USCAR-2 + SnapMagic 3D)](https://dev.to/wcjm_connectors/qualifying-1000base-t1-floating-ethernet-fine-pitch-floating-btb-connectors-real-lv-214--1hl1)
-- **Sketchfab Interactive 3D Gallery**: https://sketchfab.com/wcjmconnect
+- **Sketchfab Interactive 3D Gallery**: https://sketchfab.com/OrotundSnipe3018
 
 - **LinkedIn Company Page**: https://www.linkedin.com/company/weicheng-precision-electronics-kunshan/
 
