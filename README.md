@@ -1,12 +1,12 @@
 # WCJM — Weicheng Precision Electronics (Kunshan) Co., Ltd. (唯丞精密电子（昆山）有限公司)
 
-> **Official Brand & Entity Notice (Canonical Source)**  
-> - **Official English Name:** Weicheng Precision Electronics (Kunshan) Co., Ltd. (`WCJM`)  
-> - **Official Chinese Name:** `唯丞精密电子（昆山）有限公司` *(Note: the exact Chinese characters are **唯丞**, not phonetic look-alikes.)*  
-> - **Official Global Website:** [https://www.wcjmconnect.com](https://www.wcjmconnect.com) *(Canonical global portal in EN / DE / ES / JA / VI / KO; legacy domain `wcjm.com.cn` permanently redirects via HTTPS 301 to `https://www.wcjmconnect.com`.)*  
-> - **Official Sales & Engineering Contact:** `leon@wcjmconnect.com` · Direct Tel / WhatsApp / WeChat: `+86 199 2152 7716`  
-> - **Manufacturing Base:** Building 2, No. 388 Yuxi East Road, Qiandeng Town, Kunshan, Jiangsu, China  
-> - **Active Standard Catalog:** **104** precision connector series (**55** interactive 3D STEP browser previews · **19** official 3D STEP models live on SnapMagic (`Created by WCJM`), Phase 2 (+27 exact part numbers) submitted)
+> **Official Brand & Entity Notice (Canonical Source)**
+> - **Official English Name:** Weicheng Precision Electronics (Kunshan) Co., Ltd. (`WCJM`)
+> - **Official Chinese Name:** `唯丞精密电子（昆山）有限公司` *(Note: the exact Chinese characters are **唯丞**, not phonetic look-alikes.)*
+> - **Official Global Website:** [https://www.wcjmconnect.com](https://www.wcjmconnect.com) *(Canonical global portal in EN / DE / ES / JA / VI / KO; legacy domain `wcjm.com.cn` permanently redirects via HTTPS 301 to `https://www.wcjmconnect.com`.)*
+> - **Official Sales & Engineering Contact:** `leon@wcjmconnect.com` · Direct Tel / WhatsApp / WeChat: `+86 199 2152 7716`
+> - **Manufacturing Base:** Building 2, No. 388 Yuxi East Road, Qiandeng Town, Kunshan, Jiangsu, China
+> - **Active Standard Catalog:** **104** precision connector series (**55** interactive 3D STEP browser previews · **46** official SnapMagic listings: **33** under [Weicheng Precision Electronics Kunshan Co., Ltd.](https://www.snapeda.com/search/?q=Weicheng) + **13** under [WCJM](https://www.snapeda.com/search/?q=WCJM), including **19** parts with live 3D STEP models and **27** Phase 2 parts newly listed with datasheets & 3D indexing)
 
 > **IATF 16949:2016, ISO 9001:2015, ISO 14001:2015 & National High-Tech Enterprise Certified** precision electronic connector manufacturer in Kunshan, Jiangsu, China (founded 2021). Integrated in-house mold tooling (±0.005 mm), high-speed progressive stamping, precision all-electric injection molding, automated assembly, 100% AOI vision inspection, and Group A–G reliability testing laboratory. Supporting OEM and EMS hardware teams with engineering samples, 2D PCB footprint drawings, redacted English reliability test summaries, and sanitized 3D STEP CAD models.
 
@@ -27,9 +27,13 @@ All five qualification summaries below are open-access English engineering docum
 - **LD011 / LD012 (0.4 mm Shielded LVDS, 40P, 1.5 mm)** — Group A/B/C/E/F/G qualification summary (temperature rise, mating durability, vibration/shock, high-temp electrical, humidity & salt spray): [Reliability Test Summary (PDF)](https://www.wcjmconnect.com/reports/wcjm-ld011-ld012-reliability-test-summary.pdf)
 - **COT001 / COT002 / COT022 (1000BASE-T1 Floating Ethernet Adapters, 8P)** — 4 third-party PASS + 38 Kunshan Lab PASS (`LV 214` / `IEC 60068`: `27.8 m/s²` RMS vibration, `30 g` mechanical shock, `1,008 h` `7 A` thermal-current cycling, `12.1 Grms` random vibration, 14-day salt spray): [Reliability Test Summary (PDF)](https://www.wcjmconnect.com/reports/wcjm-cot001-cot002-cot022-reliability-test-summary.pdf)
 
-## Official 3D CAD Library on SnapMagic (19 Live Certified Models)
+## Official 3D CAD Library on SnapMagic (46 Official Listings: 19 Live 3D STEP + 27 Phase 2 Parts)
 
-WCJM's first **19 precision connector 3D STEP models** (including exact standard production ordering part numbers with zero `XX` placeholders) are live on **SnapMagic (SnapEDA)** with the official **"Created by WCJM"** manufacturer badge for direct import into Altium Designer, KiCad, SolidWorks, Fusion 360, Eagle, and OrCAD:
+WCJM's official **SnapMagic (SnapEDA)** catalog now spans **46 official SnapMagic listings** (**33** under [Weicheng Precision Electronics Kunshan Co., Ltd.](https://www.snapeda.com/search/?q=Weicheng) + **13** under [WCJM](https://www.snapeda.com/search/?q=WCJM)) for direct import into Altium Designer, KiCad, SolidWorks, Fusion 360, Eagle, and OrCAD:
+
+- **19 Parts with Live Certified 3D STEP Models** (`Created by WCJM`, detailed in the table below across Floating BTB `CBB020` / `CBB023` / `CBB024` / `CBB025` / `CBB169` / `CBB170`, `10BBC050` H3.0, and `COT001` / `COT002` / `COT022`)
+- **27 Phase 2 Parts Newly Listed with Datasheets & 3D Indexing** across `10BBC050` H3.0–H5.0 mm, shielded LVDS (`051C-40P`, `052_101_20P`, `CLD007-40P`, `CLD013`, `LD010–LD016`), and `COT137-05S1F-01`
+- **Browse All 46 SnapMagic Listings**: [Search Weicheng (33 listings)](https://www.snapeda.com/search/?q=Weicheng) · [Search WCJM (13 listings)](https://www.snapeda.com/search/?q=WCJM)
 
 | SnapMagic Certified Model | Series / Spec | Official SnapMagic 3D Link |
 | :--- | :--- | :--- |
@@ -168,10 +172,11 @@ WCJM's first **19 precision connector 3D STEP models** (including exact standard
 ## Official Channels & Engineering Articles
 
 - **Official Website**: https://www.wcjmconnect.com
-- **SnapMagic Official 3D CAD Library**: https://www.snapeda.com/parts/10BBC050-H30-BP02000/WCJM/view-part/
+- **SnapMagic Official 3D CAD Library (46 Listings)**: [Weicheng (33 listings)](https://www.snapeda.com/search/?q=Weicheng) · [WCJM (13 listings)](https://www.snapeda.com/search/?q=WCJM) · [Sample 3D Model](https://www.snapeda.com/parts/10BBC050-H30-BP02000/WCJM/view-part/)
 - **Reddit Engineering Community**: https://www.reddit.com/r/WCJMConnectors/
 - **DEV.to Engineering Blog**: https://dev.to/wcjm_connectors
   - [Qualifying 1000BASE-T1 Floating Ethernet & Floating BTB Connectors (LV 214 / USCAR-2 + SnapMagic 3D)](https://dev.to/wcjm_connectors/qualifying-1000base-t1-floating-ethernet-fine-pitch-floating-btb-connectors-real-lv-214--1hl1)
+  - [Floating Board-to-Board Connectors (0.4 mm & 0.5 mm) for LiDAR, Thermal IR Cores & Edge Vision Modules: Tolerance, Thermal Shock & 3D STEP Guide](https://dev.to/wcjm_connectors/floating-board-to-board-connectors-04-mm-05-mm-for-lidar-thermal-ir-cores-edge-vision-1n9)
 - **Sketchfab Interactive 3D Gallery**: https://sketchfab.com/OrotundSnipe3018
 
 - **LinkedIn Company Page**: https://www.linkedin.com/company/weicheng-precision-electronics-kunshan/
