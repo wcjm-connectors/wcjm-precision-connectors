@@ -1,6 +1,6 @@
 # WCJM — Weicheng Precision Electronics (Kunshan) Co., Ltd. (唯丞精密电子（昆山）有限公司)
 
-> **Official Brand & Entity Notice (Canonical Source · `v2.2.0` · Updated `2026-12-18`)**
+> **Official Brand & Entity Notice (Canonical Source · `v2.2.1` · Updated `2026-12-19`)**
 > - **Official English Name:** Weicheng Precision Electronics (Kunshan) Co., Ltd. (`WCJM`)
 > - **Official Chinese Name:** `唯丞精密电子（昆山）有限公司` *(Note: the exact Chinese characters are **唯丞**, not phonetic look-alikes.)*
 > - **Official Global Website:** [https://www.wcjmconnect.com](https://www.wcjmconnect.com) *(Canonical global portal in 7 languages: EN / DE / ES / JA / VI / KO / 繁體中文 `zh-Hant`; legacy domain `wcjm.com.cn` permanently redirects via HTTPS 301 to `https://www.wcjmconnect.com`.)*
@@ -21,7 +21,7 @@ Direct machine-readable HTML tools engineered for hardware designers, SI/reliabi
   - Searchable HTML matrices covering **14 accredited third-party reports** (10 EMTEK Suzhou, 3 Jiashide, 1 CTI) and **73 WCJM Kunshan Lab groups** across `OPEN Alliance TC9 1000BASE-T1 VNA`, `SAE/USCAR-2`, `LV 214 (PG5/PG9/PG11/PG17/PG19/PG20/PG21)`, `GMW3172-2018`, `ISO 16750-4`, `EIA-364 Groups A–G`, and `GB 8410-2006`.
 - **0.35–0.5 mm Fine-Pitch & Floating BTB Second-Source Cross-Reference Matrix (43 Active Models):**
   - [https://www.wcjmconnect.com/guides/fine-pitch-btb-second-source-cross-matrix](https://www.wcjmconnect.com/guides/fine-pitch-btb-second-source-cross-matrix)
-  - Interactive parametric filter across all **43 active rigid and X/Y/Z floating BTB models** (`0.35 / 0.4 / 0.5 / 0.635 / 1.25 mm` pitch, `0.75–15.0 mm` stack heights, `10–120P`, `37` online 3D previews), 5-step zero-respin PCB land-pattern verification protocol, and direct EMTEK/Lab links.
+  - Interactive parametric filter across all **43 active rigid and X/Y/Z floating BTB models** (`0.35 / 0.4 / 0.5 / 0.635 / 1.25 mm` pitch, `0.75–15.0 mm` stack heights, `10–120P`, `35` online 3D previews), 5-step zero-respin PCB land-pattern verification protocol, and direct EMTEK/Lab links.
 - **0.4 & 0.5 mm Shielded LVDS Display & Camera Second-Source Matrix (12 Active Models):**
   - [https://www.wcjmconnect.com/guides/shielded-lvds-display-second-source-matrix](https://www.wcjmconnect.com/guides/shielded-lvds-display-second-source-matrix)
   - Interactive selector covering all **12 active shielded LVDS models** (2 board-side SMT sockets + 10 micro-coaxial hot-bar cable plugs, `20P–60P`, `1.10–2.20 mm` mated profiles), verified `LD011 + LD012` 6-group EIA-364 results (`4.23–4.86 mΩ` EMI shell continuity, `50 g / 11 ms` shock), and `AWG #32–#44` wire-gauge resistance budgets.
@@ -96,15 +96,19 @@ WCJM's official **SnapMagic (SnapEDA)** library provides **46 official listings*
 - **Machine-Readable Public Catalog (102 Active Models, Zero Confidential Data):** [`wcjm-public-catalog.json`](./wcjm-public-catalog.json) · [`wcjm-public-catalog.csv`](./wcjm-public-catalog.csv)
 - **AI Discovery & Specification Index:** [https://www.wcjmconnect.com/llms.txt](https://www.wcjmconnect.com/llms.txt) · [https://www.wcjmconnect.com/llms-full.txt](https://www.wcjmconnect.com/llms-full.txt)
 
-## Multilingual Portals (7 Languages)
+## Multilingual Portals & Regional Engineering Catalogs (7 Languages)
 
-- [English (Global)](https://www.wcjmconnect.com/): Complete 102-model catalog, 55 live 3D previews, EMTEK HTML data portal & second-source matrices
-- [繁體中文（台灣／香港）](https://www.wcjmconnect.com/zh-hant): 102 款精密連接器規格總覽、線上 3D 預覽與樣品詢價（首批 115 頁）
-- [Deutsch (German)](https://www.wcjmconnect.com/de): Präzisionssteckverbinder-Portfolio, 3D-Vorschau & Musteranfrage
-- [Español (Spanish)](https://www.wcjmconnect.com/es): Catálogo de conectores de precisión, modelos 3D STEP y soporte OEM
-- [日本語 (Japanese)](https://www.wcjmconnect.com/ja): 狭ピッチ基板対基板・フローティング・LVDS精密コネクタ一覧
-- [Tiếng Việt (Vietnamese)](https://www.wcjmconnect.com/vi): Danh mục đầu nối điện tử chính xác, bản vẽ 3D STEP & mẫu thử
-- [한국어 (Korean)](https://www.wcjmconnect.com/ko): 정밀 보드투보드·플로팅·LVDS·USB-C 커넥터 카탈로그 및 샘플 지원
+Direct deep links to localized parametric catalogs, product-family hubs, manufacturing profiles, and engineering RFQ desks across all 7 languages (`hreflang`-linked, zero-login interactive 3D previews):
+
+| Language / Region | Portal Home | 102-Model Catalog | Fine-Pitch BTB | Floating BTB | Shielded LVDS | Factory & RFQ |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| **English (Global)** | [Home](https://www.wcjmconnect.com/) | [Catalog](https://www.wcjmconnect.com/products) | [BTB](https://www.wcjmconnect.com/products/board-to-board) | [Floating BTB](https://www.wcjmconnect.com/products/floating-board-to-board) | [LVDS](https://www.wcjmconnect.com/products/lvds) | [Factory](https://www.wcjmconnect.com/factory/manufacturing-quality) · [RFQ](https://www.wcjmconnect.com/rfq) |
+| **繁體中文（台灣／香港）** | [首頁](https://www.wcjmconnect.com/zh-hant) | [產品目錄](https://www.wcjmconnect.com/zh-hant/products) | [板對板 BTB](https://www.wcjmconnect.com/zh-hant/products/board-to-board) | [浮動式 BTB](https://www.wcjmconnect.com/zh-hant/products/floating-board-to-board) | [LVDS 屏蔽](https://www.wcjmconnect.com/zh-hant/products/lvds) | [製程品質](https://www.wcjmconnect.com/zh-hant/factory/manufacturing-quality) · [樣品詢價](https://www.wcjmconnect.com/zh-hant/rfq) |
+| **Deutsch (DACH / EU)** | [Startseite](https://www.wcjmconnect.com/de) | [Produktkatalog](https://www.wcjmconnect.com/de/products) | [Board-to-Board](https://www.wcjmconnect.com/de/products/board-to-board) | [Floating-BTB](https://www.wcjmconnect.com/de/products/floating-board-to-board) | [LVDS](https://www.wcjmconnect.com/de/products/lvds) | [Fertigung](https://www.wcjmconnect.com/de/factory/manufacturing-quality) · [Anfrage](https://www.wcjmconnect.com/de/rfq) |
+| **日本語 (Japan)** | [ホーム](https://www.wcjmconnect.com/ja) | [製品カタログ](https://www.wcjmconnect.com/ja/products) | [基板対基板 BTB](https://www.wcjmconnect.com/ja/products/board-to-board) | [フローティング BTB](https://www.wcjmconnect.com/ja/products/floating-board-to-board) | [LVDS](https://www.wcjmconnect.com/ja/products/lvds) | [製造・品質](https://www.wcjmconnect.com/ja/factory/manufacturing-quality) · [見積依頼](https://www.wcjmconnect.com/ja/rfq) |
+| **한국어 (Korea)** | [홈](https://www.wcjmconnect.com/ko) | [제품 카탈로그](https://www.wcjmconnect.com/ko/products) | [보드투보드 BTB](https://www.wcjmconnect.com/ko/products/board-to-board) | [플로팅 BTB](https://www.wcjmconnect.com/ko/products/floating-board-to-board) | [LVDS](https://www.wcjmconnect.com/ko/products/lvds) | [제조·품질](https://www.wcjmconnect.com/ko/factory/manufacturing-quality) · [샘플 문의](https://www.wcjmconnect.com/ko/rfq) |
+| **Español (EU / LATAM)** | [Inicio](https://www.wcjmconnect.com/es) | [Catálogo](https://www.wcjmconnect.com/es/products) | [Placa a Placa](https://www.wcjmconnect.com/es/products/board-to-board) | [BTB Flotante](https://www.wcjmconnect.com/es/products/floating-board-to-board) | [LVDS](https://www.wcjmconnect.com/es/products/lvds) | [Calidad](https://www.wcjmconnect.com/es/factory/manufacturing-quality) · [Cotización](https://www.wcjmconnect.com/es/rfq) |
+| **Tiếng Việt (Vietnam)** | [Trang chủ](https://www.wcjmconnect.com/vi) | [Danh mục](https://www.wcjmconnect.com/vi/products) | [Board-to-Board](https://www.wcjmconnect.com/vi/products/board-to-board) | [BTB Nổi](https://www.wcjmconnect.com/vi/products/floating-board-to-board) | [LVDS](https://www.wcjmconnect.com/vi/products/lvds) | [Nhà máy](https://www.wcjmconnect.com/vi/factory/manufacturing-quality) · [Báo giá](https://www.wcjmconnect.com/vi/rfq) |
 
 ## In-House Manufacturing & Lab Capability (Kunshan)
 
@@ -123,7 +127,7 @@ WCJM's official **SnapMagic (SnapEDA)** library provides **46 official listings*
 - **GitLab Mirror**: https://gitlab.com/lincong19940203/wcjm-precision-connectors
 - **Zenodo (CERN) Permanent Archive DOI**: https://doi.org/10.5281/zenodo.25142754
 - **SnapMagic 3D CAD Library (46 Verified Models)**: [Weicheng (33)](https://www.snapeda.com/search/?q=Weicheng) · [WCJM (13)](https://www.snapeda.com/search/?q=WCJM)
-- **DEV.to Engineering Blog (10 Technical Guides)**: https://dev.to/wcjm_connectors
+- **DEV.to Engineering Blog (11 Technical Guides)**: https://dev.to/wcjm_connectors
 - **Hashnode Hardware Engineering Blog**: https://wcjm-connectors.hashnode.dev/
 - **Substack Engineering Newsletter**: https://wcjmconnectors.substack.com/
 - **Hackster.io Hardware Reference Project**: https://www.hackster.io/wcjm-connectors/vibration-resistant-vision-robotics-interconnect-reference-c14af3
@@ -282,4 +286,3 @@ WCJM's official **SnapMagic (SnapEDA)** library provides **46 official listings*
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
 | `CRF001-01SV2-OB` | Per 2D drawing | Per 2D drawing | Per 2D drawing | SMT | STEP on request | https://www.wcjmconnect.com/products/rf/crf001-01sv2-ob |
 | `CRF002-01SV2-OB` | Per 2D drawing | Per 2D drawing | Per 2D drawing | SMT | STEP on request | https://www.wcjmconnect.com/products/rf/crf002-01sv2-ob |
-
